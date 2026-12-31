@@ -1,20 +1,20 @@
 # Nexuswerk
 
-Mein eigener Assistent für den Alltag. Er heißt Helsy.
+My own assistant for everyday life. His name is Helsy.
 
-Termine, Mails, Nachrichten, Dateien: Bei mir liegt alles irgendwo. Helsy soll es zusammenbringen und sich melden, wenn etwas wichtig ist. Und sonst Ruhe geben.
+Appointments, emails, messages, files: my stuff is all over the place. Helsy is meant to bring it together and speak up when something matters. And otherwise leave me alone.
 
-**Worum es geht**
+**The idea**
 
-- Du redest mit ihm wie mit einem Menschen
-- Er behält Termine und Zusagen im Blick
-- Er findet die Datei, die du meinst
-- Bevor er etwas verschickt, fragt er dich
+- You talk to him like you would to a person
+- He keeps an eye on appointments and promises
+- He finds the file you mean
+- Before he sends anything, he asks you
 
-**Stand**
+**Where it's at**
 
-Noch mitten im Bau, für Mac und iPhone. Vieles läuft bei mir schon, manches wackelt noch.
+Still being built, for Mac and iPhone. A lot of it already runs for me, some of it is still shaky.
 
-Der Code ist gerade nicht öffentlich. Vielleicht später.
+The code isn't public right now. Maybe later.
 
-Mehr dazu: [nexuswerk.de](https://nexuswerk.de)
+More: [nexuswerk.de](https://nexuswerk.de)
